@@ -42,8 +42,8 @@
 *.sln.docstates
 
 # Build directories (Output folders)
-[Debug]/
-[Release]/
+Debug/
+Release/
 x64/
 x86/
 ARM/
