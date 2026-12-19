@@ -1,5 +1,7 @@
 # Shell-Dash
 
+**English** · [Español](#español)
+
 Welcome! This is a 2D platformer video game developed in **C++** using the **SFML** multimedia library. This project was developed individually during the early stages of my university career to apply and integrate advanced concepts of **Dynamic Data Structures** (Stacks and Queues) within a real-world game development environment.
 
 ---
@@ -56,3 +58,13 @@ The codebase is modularized into well-defined classes to separate game loop logi
 1. Clone this repository:
    ```bash
    git clone [https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git)
+
+---
+
+## Español
+
+Juego de plataformas 2D hecho en **C++** con la biblioteca **SFML**, desarrollado de forma individual en los primeros años de la facultad.
+
+Está inspirado en las plataformas clásicas de Mario: hay que llegar a la puerta de salida esquivando los caparazones que cruzan la pantalla. Lo más destacado es que **no usa los contenedores estándar de C++** (`std::queue` ni `std::stack`): las pilas y colas que manejan los caparazones están implementadas desde cero con punteros.
+
+**Tecnologías:** C++, SFML, estructuras de datos propias.
